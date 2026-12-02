@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-American Airlines saved $40,000 in 1987 by eliminating one olive from each salad served in first-class.
+A standard slinky measures 87 feet when stretched out.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
