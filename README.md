@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-A standard slinky measures 87 feet when stretched out.
+5,840 people with pillow related injuries checked into U.S. emergency rooms in 1992.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
