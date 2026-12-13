@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-The Olympic was the sister ship of the Titanic, and she provided twenty-five years of service.
+The only two days of the year in which there are no professional sports games--MLB, NBA, NHL, or NFL--are the day before and the day after the Major League All-Star Game.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
