@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-The average chocolate bar has 8 insects’ legs melted into it.
+In eighteenth-century English gambling dens, there was an employee whose only job was to swallow the dice if there was a police raid.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
