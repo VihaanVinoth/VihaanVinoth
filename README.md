@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-100% of lottery winners do gain weight
+On a Canadian two-dollar bill, the American flag is flying over the Parliament Building.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
