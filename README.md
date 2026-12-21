@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-On a Canadian two-dollar bill, the American flag is flying over the Parliament Building.
+King Louis XIX ruled France for 15 minutes.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
