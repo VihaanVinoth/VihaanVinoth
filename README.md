@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-King Louis XIX ruled France for 15 minutes.
+If done perfectly, a rubix cube combination can be solved in 17 turns.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
