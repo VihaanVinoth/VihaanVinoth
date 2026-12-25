@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-Napoleon`s penis was sold to an American Urologist for $40,000.
+One in eight million people has progeria, a disease that causes people to grow faster than they age.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
