@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-One in eight million people has progeria, a disease that causes people to grow faster than they age.
+An Olympic gold medal must contain 92.5 percent silver
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
