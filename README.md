@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-An Olympic gold medal must contain 92.5 percent silver
+It is illegal to hunt camels in the state of Arizona.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
