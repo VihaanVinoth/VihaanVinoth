@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-The sun is 330,330 times larger than the earth.
+The human feet perspire half a pint of fluid a day
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
