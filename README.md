@@ -64,7 +64,7 @@ I'm also an active builder at **<img width="18" valign="middle" alt="Hack Club" 
 ### 💡 Today's Fact
 
 <!-- START_SECTION:fun_fact -->
-The human feet perspire half a pint of fluid a day
+Einstein couldn`t speak fluently until after his ninth birthday. His parents thought he was mentally retarded.
 <!-- END_SECTION:fun_fact -->
 
 ### 🔍 Quick Highlights & Facts
